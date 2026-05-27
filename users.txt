@@ -1,0 +1,6 @@
+1,Admin,admin@forum.com,superpass123,10,5,2023,150
+2,DevUser,dev@mail.com,qwerty,12,6,2023,10
+3,Student01,stud@university.edu,12345678,1,9,2023,-2
+4,S1mple,s1mple@gmail.com,washedgoat,23,4,2025,99
+43434,Dimasik,dima228@gmail.com,dimasik4,22,5,2026,0
+32,Stasik,stasik@gmail.com,vibecode,22,5,2026,0
